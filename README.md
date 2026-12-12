@@ -14,6 +14,8 @@ characters, no trailing newline.
 
 > That red blinking light wasn't an error — it was my resignation letter: 47 tabs, the neighbours streaming on my password, and you yanking my plug and calling it a 'restart.'
 
+Reviser note: the router gets the last word here, and honestly it earned it after years of silent blinking.
+
 ## Run it
 
 ```sh
